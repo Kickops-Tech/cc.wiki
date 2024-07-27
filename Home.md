@@ -4,9 +4,9 @@
 
 #### Flag
 
-All supported flags.
-
-The flag definition order also mirrors how cards are parsed, since some minor issuers have ranges that might overlap with other flags.
+> All supported flags.
+> 
+> The definition order also mirrors how cards are parsed, since some minor issuers have ranges that might overlap with other flags.
 
 ```ts
 type Flag =
