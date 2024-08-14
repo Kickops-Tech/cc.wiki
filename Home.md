@@ -70,6 +70,14 @@ getFlag(number: string): Flag | false;
 getFlagName(number: string): Flag | false;
 ```
 
+#### getFlagNameFromSlug
+
+> Returns the credit card name related to the given slug, an empty string is returned if the slug doesn't have a matching name.
+
+```ts
+getFlagNameFromSlug(flag: Flag | string): string;
+```
+
 #### isValid
 
 > Validates the credit card using Luhn's algorithm.
